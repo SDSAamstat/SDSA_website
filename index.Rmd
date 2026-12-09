@@ -61,8 +61,8 @@ library(kableExtra)
 dt_url <- c(
   "https://us02web.zoom.us/webinar/register/WN_2KG2Y9-LSRaXuSXwX7wMNQ#/registration",
   "https://us02web.zoom.us/webinar/register/WN_5OuKis46ThyozBN4mMBHqQ",
-  " ",
-  " "
+  "https://us02web.zoom.us/webinar/register/WN_Utyfc_QiRTuJvRS4imNABA",
+  "https://us02web.zoom.us/webinar/register/WN_EPP2Wnt0RMuWFtvrPS_Dow"
   )
 
 tib = tibble(
@@ -70,7 +70,7 @@ tib = tibble(
     "09/17/2026",
     "10/08/2026",
     "11/12/2026",
-    "12/12/2026"
+    "12/10/2026"
   ),
     `Time` = c(
     "12pm ET/ 11am CT/ 10am MT/ 9am PT",
@@ -88,7 +88,7 @@ tib = tibble(
     "Sex Differences in Alzheimer’s Disease: From Epidemiology to Pathology, Menopause, and Treatment",
     "Unbiased and Robust Analysis of Co-localization in Super-resolution Microscope Images",
     "White Matter across the Lifespan: What changes and Where?",
-    "TBA"
+    "Advancing Causal Inference in Aging Research Through Data Integration"
   ),
   `Registration/talk links` = c(
      "Zoom Link",
