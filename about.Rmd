@@ -7,7 +7,7 @@ output:
 
 <h1> About the SDSA Interest Group </h1>
 
-## Officers:
+## Officers: {.tabset}
 
 ### 2026- 2027:
 
